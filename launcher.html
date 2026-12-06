@@ -1,10 +1,85 @@
-<!doctype html><html lang="ru"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#10051f"><meta name="description" content="Информация о разработке собственного лаунчера Minecraft-сервера Averis."><title>Свой лаунчер | Averis</title><link rel="icon" href="./assets/averis-sheep.webp" type="image/webp"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="./app.css"></head><body><header class="app-header"><div class="app-bar">
-    <a class="app-brand" href="./index.html" aria-label="Averis — на главную"><img src="./assets/averis-sheep.webp" alt="" width="44" height="44"><span>AVERIS</span></a>
-    <nav id="nav" class="app-nav" aria-label="Навигация"><a  href="./index.html">Главная</a><a  href="./navigator.html">Навигатор</a><a  href="./rules.html">Правила</a><a class="active" aria-current="page" href="./launcher.html">Лаунчер</a><a  href="./story.html">Сюжет</a><a  href="./join.html">Как попасть</a><a class="mobile-discord" href="https://discord.gg/8wbv5TZtAA" target="_blank" rel="noopener noreferrer">Вступить в Discord ↗</a></nav>
-    <a class="app-discord" href="https://discord.gg/8wbv5TZtAA" target="_blank" rel="noopener noreferrer"><span class="live-pip"></span> Вступить в Averis ↗</a>
-    <button id="menu-toggle" class="app-toggle" aria-label="Открыть меню" aria-controls="nav" aria-expanded="false"><span></span><span></span><span></span></button>
-  </div></header><main><section class="page-hero"><div class="app-wrap page-hero-inner"><div><span class="app-eyebrow">AVERIS / ЛАУНЧЕР</span><h1 class="app-title">СВОЙ ПУТЬ<br><em>В ИГРУ.</em></h1><p class="app-copy">Для Averis разрабатывается собственный лаунчер. Здесь будут новости о нём и ссылка на установку, когда появится готовый релиз.</p></div><img class="page-hero-art" src="./assets/averis-sheep.webp" width="190" height="190" alt="Облачный барашек — эмблема Averis"></div></section><section class="page-section app-wrap"><div class="content-stack"><article class="glass-panel"><span class="app-eyebrow">01 / О ПРОГРАММЕ</span><h2>Зачем Averis свой лаунчер?</h2><p>Идея — упростить запуск сервера: собрать необходимые компоненты проекта и обновления в одном понятном месте. Это отдельная часть разработки Averis, а не просто кнопка «Играть».</p><p>Список функций и системные требования будут опубликованы после окончательного тестирования, чтобы не обещать того, чего пока нет.</p><div class="discord-note"><strong>Статус: разработка</strong><p>Проверенная ссылка на установщик пока не опубликована. Не скачивай «лаунчеры Averis» из случайных источников.</p><a class="app-button outline" href="https://github.com/FunnySculk/AverisLauncher" target="_blank" rel="noopener noreferrer">Репозиторий разработки ↗</a></div></article><aside class="glass-panel"><span class="app-eyebrow">02 / ДОСТУП</span><h2>Как узнать о выходе?</h2><p>Информация о релизе и доступе появится в официальном Discord. Чтобы попасть на сервер, всё равно понадобится заявка.</p><a class="app-button" href="https://discord.gg/8wbv5TZtAA" target="_blank" rel="noopener noreferrer">Discord Averis ↗</a><p style="margin-top:19px"><a href="./join.html">Как подать заявку →</a></p></aside></div></section></main><footer class="app-footer"><div class="app-wrap">
-    <div class="app-footer-top"><a class="app-brand" href="./index.html"><img src="./assets/averis-sheep.webp" alt="" width="46" height="46"><span>AVERIS</span></a><p>Мир, в котором твои решения становятся частью истории.</p><a class="app-footer-discord" href="https://discord.gg/8wbv5TZtAA" target="_blank" rel="noopener noreferrer">Discord Averis ↗</a></div>
-    <nav class="app-footer-links" aria-label="Нижняя навигация"><a href="./index.html">Главная</a><a href="./navigator.html">Навигатор</a><a href="./rules.html">Правила</a><a href="./launcher.html">Лаунчер</a><a href="./story.html">Сюжет</a><a href="./join.html">Как попасть</a></nav>
-    <div class="app-footer-bottom">© <span class="year">2026</span> Averis. Независимый Minecraft-проект. <span>Не связан с Mojang или Microsoft.</span></div>
-  </div></footer><script src="./app.js" defer></script></body></html>
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101010">
+  <meta name="description" content="Официальный Averis Launcher для Windows и инструкция по установке.">
+  <title>Лаунчер · Averis</title>
+  <link rel="canonical" href="https://funnysculk.github.io/averis-website/launcher.html">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:site_name" content="Averis">
+  <meta property="og:title" content="Лаунчер · Averis">
+  <meta property="og:description" content="Официальный Averis Launcher для Windows и инструкция по установке.">
+  <meta property="og:url" content="https://funnysculk.github.io/averis-website/launcher.html">
+  <meta property="og:image" content="https://funnysculk.github.io/averis-website/assets/averis-preview.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="AVERIS. Серебристая бабочка над долиной">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./app.css">
+
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#content">К содержанию</a>
+  <header class="site-header">
+    <div class="wrap header-bar">
+      <a class="brand" href="./" aria-label="Averis, главная"><img src="./favicon.svg" width="29" height="29" alt=""><span>AVERIS</span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" hidden><span>Меню</span><span class="menu-symbol" aria-hidden="true"></span></button>
+      <nav id="site-nav" class="site-nav" aria-label="Основная навигация">
+        <a href="./about.html">О проекте</a>
+        <a href="./characters.html">Персонажи</a>
+        <a href="./progression.html">Развитие</a>
+        <a href="./story.html">Сюжет</a>
+        <a href="./rules.html">Правила</a>
+        <a href="./launcher.html" aria-current="page">Лаунчер</a>
+        <a href="./join.html">Как попасть</a>
+      </nav>
+      <a class="header-discord" href="https://discord.gg/8wbv5TZtAA">Discord <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+  <main id="content">
+<section class="page-head">
+  <div class="wrap">
+    <p class="kicker">Для Windows</p>
+    <h1>Лаунчер</h1>
+    <p class="lede">Averis Launcher помогает установить игровые компоненты проекта и запустить Minecraft.</p>
+    <div class="actions"><a class="button" href="https://github.com/FunnySculk/AverisLauncher/releases/download/ServerAveris/Averis-2.2.6-setup.exe">Скачать установщик <span aria-hidden="true">↓</span></a><a class="arrow-link" href="https://github.com/FunnySculk/AverisLauncher/releases/tag/ServerAveris">Релиз на GitHub <span aria-hidden="true">↗</span></a></div>
+  </div>
+</section>
+<div class="wrap install-layout">
+  <section><h2>Установка</h2><ol class="steps">
+    <li><div><h3>Скачай установщик Windows</h3><p>Официальный файл называется <code>Averis-2.2.6-setup.exe</code>.</p></div></li>
+    <li><div><h3>Установи и открой лаунчер</h3><p>Запусти скачанный файл и пройди шаги установщика. Затем открой Averis Launcher из меню «Пуск».</p></div></li>
+    <li><div><h3>Запусти игру</h3><p>Дождись подготовки файлов в лаунчере. Для первого входа на сервер следуй инструкции команды, которую получишь после одобрения заявки.</p></div></li>
+  </ol></section>
+  <aside class="border-note"><h2>Версии</h2><dl class="specs"><div><dt>Averis Launcher</dt><dd>2.2.6</dd></div><div><dt>Minecraft Java</dt><dd>26.2</dd></div><div><dt>Astral Progression</dt><dd>1.9.10</dd></div></dl><p>Лаунчер и мод выпускаются отдельно. Ссылка выше ведёт к официальному установщику Windows.</p><a class="arrow-link" href="./join.html">Как подать заявку <span aria-hidden="true">↗</span></a></aside>
+</div>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-top">
+        <div>
+          <a class="brand" href="./" aria-label="Averis, главная"><img src="./favicon.svg" width="29" height="29" alt=""><span>AVERIS</span></a>
+          <p>Независимый Minecraft-проект.</p>
+        </div>
+        <nav aria-label="Дополнительная навигация">
+          <a href="./">Главная</a>
+        <a href="./navigator.html">Навигатор</a>
+        <a href="./rules.html">Правила</a>
+        <a href="./launcher.html" aria-current="page">Лаунчер</a>
+        <a href="./join.html">Как попасть</a>
+        </nav>
+        <a class="arrow-link" href="https://discord.gg/8wbv5TZtAA">Discord Averis <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Averis. Проект не связан с Mojang или Microsoft.</span>
+        <button type="button" class="sound-toggle" aria-pressed="false" hidden>Звук интерфейса <span data-sound-state aria-hidden="true">выкл.</span></button>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
