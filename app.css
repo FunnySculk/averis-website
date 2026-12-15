@@ -44,7 +44,7 @@ p a:hover{color:white}
 .header-bar,.brand,.site-nav,.header-discord,.actions,.button,.arrow-link,.kicker,.version,.footer-bar,.site-footer nav,.menu-toggle{display:flex;align-items:center}
 .header-bar{min-height:84px;justify-content:space-between;gap:24px}
 .brand{gap:10px;color:#f0f9ff;font-weight:800;font-size:21px;letter-spacing:.145em}
-.brand img{width:44px;height:44px}
+.brand img{width:48px;height:48px;border-radius:26%;object-fit:contain}
 .site-nav{gap:clamp(18px,2.4vw,48px)}
 .site-nav a,.header-discord{font-size:15px;font-weight:700}
 .site-nav a{color:#d4e3f7;position:relative;padding:14px 0}
@@ -224,7 +224,7 @@ figcaption{color:var(--dim);margin-top:10px;font-size:14px}
 @media(max-width:740px){
   .wrap{width:89%}
   .brand{font-size:17px;gap:6px}
-  .brand img{width:36px;height:auto}
+  .brand img{width:40px;height:40px}
   .header-bar{min-height:64px;gap:9px}
   .menu-toggle,.header-discord{font-size:14px;padding:0 12px;min-height:38px}
   .hero{background:#0b2145}
