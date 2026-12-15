@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+ <defs>
+  <linearGradient id="ice" x1="0" x2=".35" y1="0" y2="1"><stop stop-color="#bfedff"/><stop offset="1" stop-color="#306aa6"/></linearGradient>
+  <path id="star" d="M0-6Q.6-.6 5 0Q.6.6 0 6Q-.6.6-5 0Q-.6-.6 0-6" fill="#ffdfab" stroke="none"/>
+ </defs>
+ <g fill="none" stroke="#bae7ff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+  <path fill="#21446d" d="M3 19q17-2 29 8 12-10 29-8v32q-14-3-29 5Q17 48 3 51Z"/>
+  <path d="M32 52q-9-9-24-7V14q15 0 24 10 9-10 24-10v31q-15-2-24 7Z" fill="url(#ice)"/>
+  <path d="M32 24v28M13 21q7 1 13 5m-13 2q7 1 13 5m-13 2q7 1 13 5m12-13q6-5 13-6m-13 13q6-5 13-6m-13 13q6-5 13-6" stroke="#eaf7ff"/>
+  <path d="M18 45v13l4-3 4 5V48Z" fill="#dc6b65" stroke="#ffb6a4"/>
+  <use href="#star" x="30" y="10"/><use href="#star" transform="translate(41 8) scale(.5)"/>
+ </g>
+</svg>

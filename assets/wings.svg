@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+ <defs>
+  <linearGradient id="ice" x1="0" x2=".35" y1="0" y2="1"><stop stop-color="#bfedff"/><stop offset="1" stop-color="#306aa6"/></linearGradient>
+  <path id="star" d="M0-6Q.6-.6 5 0Q.6.6 0 6Q-.6.6-5 0Q-.6-.6 0-6" fill="#ffdfab" stroke="none"/>
+ </defs>
+ <g fill="none" stroke="#bae7ff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+  <g transform="rotate(-12 32 32)">
+   <g id="wing">
+    <path d="M32 36C25 5-2 4 6 18c4 8 2 15 15 18-20 11 4 34 11 0Z" fill="url(#ice)"/>
+    <path d="M32 36Q16 30 9 15M32 36Q17 43 18 51M22 36h10" stroke="#edf9ff" stroke-width="1.2"/>
+    <path d="M32 30Q29 19 25 19"/>
+   </g>
+   <use href="#wing" transform="translate(64 0) scale(-1 1)"/>
+   <path d="M32 28v14" stroke="#fbecbe" stroke-width="2.6"/>
+  </g>
+  <use href="#star" x="19" y="8"/><use href="#star" x="54" y="47"/>
+  <use href="#star" transform="translate(45 56) scale(.52)"/>
+ </g>
+</svg>
