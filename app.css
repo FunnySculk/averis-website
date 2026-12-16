@@ -164,8 +164,7 @@ figcaption{color:var(--dim);margin-top:10px;font-size:14px}
   mask-image:none;mix-blend-mode:luminosity;
   opacity:.72
 }
-.characters .page-head{--art:url(assets/monochrome-grove.webp)}
-.story .page-head{--art:url(assets/world-monochrome.webp)}
+.characters .page-head,.story .page-head{--art:url(assets/world-monochrome.webp)}
 @media(max-width:1090px){
   .characters .page-head:before,.story .page-head:before{background-size:cover,cover,68% auto;opacity:.5}
 }
