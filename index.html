@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#0c2235">
+  <meta name="theme-color" content="#08162b">
   <meta name="description" content="Первый сезон Averis. Свободное выживание в Minecraft Java 26.2, авторские моды и необязательный сюжет.">
   <title>AVERIS — Мир без чужого сценария</title>
   <link rel="canonical" href="https://funnysculk.github.io/averis-website/">
@@ -13,111 +13,84 @@
   <meta property="og:title" content="AVERIS — Мир без чужого сценария">
   <meta property="og:description" content="Первый сезон Averis. Свободное выживание в Minecraft Java 26.2, авторские моды и необязательный сюжет.">
   <meta property="og:url" content="https://funnysculk.github.io/averis-website/">
-  <meta property="og:image" content="https://funnysculk.github.io/averis-website/assets/averis-preview.jpg">
+  <meta property="og:image" content="https://funnysculk.github.io/averis-website/assets/aurora-preview.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="AVERIS. Серебристая бабочка над долиной">
+  <meta property="og:image:alt" content="AVERIS. Барашек и светящаяся бабочка под северным сиянием">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="icon" type="image/png" sizes="64x64" href="./assets/averis-winter-64.png">
+  <link rel="apple-touch-icon" href="./assets/averis-winter-192.png">
   <link rel="stylesheet" href="./app.css">
-  <link rel="preload" href="./assets/winter-night.svg" as="image">
+  <link rel="preload" href="./assets/aurora.webp" as="image">
   <script src="./app.js" defer></script>
 </head>
-<body class="home">
+<body class="index">
   <a class="skip" href="#content">К содержанию</a>
   <header class="site-header">
     <div class="wrap header-bar">
-      <a class="brand" href="./" aria-label="Averis, главная" aria-current="page"><img src="./favicon.svg" width="29" height="29" alt=""><span>AVERIS</span></a>
-      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" hidden><span>Меню</span><span class="menu-symbol" aria-hidden="true"></span></button>
-      <nav id="site-nav" class="site-nav" aria-label="Основная навигация">
+      <a class="brand" href="./" aria-label="Averis, главная"><img src="./assets/averis-winter-192.png" width="48" height="48" alt="">AVERIS</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" hidden>Меню <span aria-hidden="true"></span></button>
+      <nav class="site-nav" id="site-nav" aria-label="Основная навигация">
         <a href="./about.html">О проекте</a>
         <a href="./characters.html">Персонажи</a>
         <a href="./progression.html">Развитие</a>
         <a href="./story.html">Сюжет</a>
         <a href="./rules.html">Правила</a>
         <a href="./launcher.html">Лаунчер</a>
-        <a href="./join.html">Как попасть</a>
+        <a href="./join.html" class="nav-join">Как попасть</a>
       </nav>
-      <a class="header-discord" href="https://discord.gg/8wbv5TZtAA">Discord <span aria-hidden="true">↗</span></a>
+      <a class="header-discord" aria-label="Discord" href="https://discord.gg/8wbv5TZtAA"><svg aria-hidden="true" width="21" height="20" viewBox="0 0 24 22" fill="currentColor"><path fill-rule="evenodd" d="M5 4Q7 3 9 2l1 2h4l1-2q2 .5 4 2 3.8 5 4 12-2.4 2.4-6.2 3.5L15.5 17l2.2-1.3-.6-.4Q12 18 7 15.3l-.7.4L8.5 17l-1.3 2.5Q3.4 18.4 1 16 1.3 9 5 4ZM10 11.6a2 2.4 0 1 0-4 0 2 2.4 0 1 0 4 0Zm8 0a2 2.4 0 1 0-4 0 2 2.4 0 1 0 4 0Z"/></svg>Discord</a>
     </div>
   </header>
   <main id="content">
-<section class="home-hero wrap" aria-labelledby="home-title">
-  <div class="hero-copy">
-    <p class="kicker"><span class="rule-mark"></span> Зимняя история · Первый сезон</p>
-    <h1 id="home-title">Averis</h1>
-    <p class="hero-line">Мир без чужого<br>сценария<span>.</span></p>
-    <p class="lede">Свободное выживание в Minecraft с авторскими способностями и необязательным сюжетом. Строй, исследуй и выбирай собственный путь.</p>
-    <div class="actions">
-      <a class="button" href="./join.html">Подать заявку <span aria-hidden="true">↗</span></a>
-      <a class="arrow-link" href="./about.html">О сервере <span aria-hidden="true">→</span></a>
-    </div>
-  </div>
-  <figure class="hero-figure">
-    <picture>
-      <img src="./assets/winter-night.svg" alt="Полумесяц над заснеженными холмами и хвойным лесом" width="1440" height="720" fetchpriority="high">
-    </picture>
-    <figcaption><span>Зимняя история</span><span>Fabric · 26.2</span></figcaption>
-  </figure>
-</section>
-<section class="home-discover band">
-  <div class="wrap editorial">
-    <div>
-      <p class="kicker"><span class="rule-mark"></span> Мир и механики</p>
-      <h2>Играй в своём темпе.</h2>
-    </div>
-    <div class="editorial-copy">
-      <p>Можно строить дом, обустраивать ферму, искать новые биомы или собирать механизмы. Очки развития приходят за обычную игру. Сюжет открывается тем, кому любопытно.</p>
-      <a class="arrow-link" href="./progression.html">Как устроено развитие <span aria-hidden="true">↗</span></a>
-    </div>
-  </div>
-</section>
-<section class="wrap home-directory" aria-labelledby="more">
-  <div class="directory-heading">
-    <img class="directory-mark" src="./favicon.svg" width="42" height="42" alt="" loading="lazy">
-    <h2 id="more">Познакомься с Averis</h2>
-  </div>
-  <div><a class="index-row" href="./characters.html">
-      <span>Персонажи</span><span>Личные способности и возможности, доступные каждому.</span><span aria-hidden="true">↗</span>
-    </a>
-        <a class="index-row" href="./story.html">
-      <span>Сюжет</span><span>Фрагмент найденного документа. Остальное открывается в игре.</span><span aria-hidden="true">↗</span>
-    </a>
-        <a class="index-row" href="./rules.html">
-      <span>Правила</span><span>Совместная игра, постройки, имущество и PvP.</span><span aria-hidden="true">↗</span>
-    </a>
-        <a class="index-row" href="./launcher.html">
-      <span>Лаунчер</span><span>Официальный установщик и порядок запуска.</span><span aria-hidden="true">↗</span>
-    </a></div>
-</section>
-<section class="band closing">
-  <div class="wrap closing-inner">
-    <img src="./assets/sheep-monochrome.webp" width="256" height="256" alt="Барашек, эмблема Averis" loading="lazy">
-    <div><h2>Увидимся в Averis.</h2><p>Знакомство, заявки и новости первого сезона в Discord.</p>
-    <a class="button" href="./join.html">Как попасть <span aria-hidden="true">↗</span></a></div>
-  </div>
-</section>
+    <section class="hero" aria-labelledby="home-title">
+      <img class="scene" src="./assets/aurora.webp" fetchpriority="high" alt="Барашек в красном шарфе смотрит на светящуюся бабочку. Над заснеженной долиной разливается северное сияние.">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="kicker"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 1v22M9 4l3 3 3-3M9 20l3-3 3 3M2 6l20 12M3 10l4-1-1-4m12 14-1-4 4-1M2 18 22 6M3 14l4 1-1 4M18 5l-1 4 4 1"/></svg> Первый сезон</p>
+          <h1 id="home-title">Averis</h1>
+          <p class="motto">Мир без чужого сценария</p>
+          <p class="lede">Сервер Minecraft со свободным выживанием, личными способностями и сюжетом по желанию.</p>
+          <div class="actions"><a class="button" href="./join.html">Подать заявку<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a><a class="button secondary" href="https://github.com/FunnySculk/AverisLauncher/releases/download/ServerAveris/Averis-Winter-2.2.12.exe">Скачать лаунчер<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg></a>
+          </div>
+          <p class="version"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 2.5 7v10l9.5 5 9.5-5V7L12 2Zm0 10 9.5-5M12 12 2.5 7m9.5 5v10"/></svg> Minecraft Java 26.2 <i></i> Fabric <i></i> Windows x64</p>
+        </div>
+      </div>
+    </section>
+    <nav class="wrap shortcuts" aria-label="Об игре"><a href="./about.html"><img src="./assets/peaks.svg" alt="" width="68" height="68"><span><strong>Мир Averis</strong>Выживание и моды</span><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 18 6M6 6h12v12"/></svg></a><a href="./characters.html"><img src="./assets/wings.svg" alt="" width="68" height="68"><span><strong>Персонажи</strong>Личные способности</span><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 18 6M6 6h12v12"/></svg></a><a href="./story.html"><img src="./assets/pages.svg" alt="" width="68" height="68"><span><strong>Архив</strong>История экспедиции</span><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 18 6M6 6h12v12"/></svg></a>
+    </nav>
+    <section class="wrap faq">
+      <h2>Перед первой игрой</h2>
+      <div>
+        <details>
+          <summary>Как попасть на сервер?</summary>
+          <p>Прочитай <a href="./rules.html">правила</a> и отправь заявку в <a href="https://discord.gg/8wbv5TZtAA">Discord Averis</a>. После одобрения команда пришлёт инструкцию для входа.</p>
+        </details>
+        <details>
+          <summary>Что нужно скачать?</summary>
+          <p>Для Windows x64 достаточно <a href="./launcher.html">Averis Launcher</a>. Войди через Ely.by и нажми «Играть». Лаунчер сам загрузит Minecraft, Fabric и нужные моды.</p>
+        </details>
+        <details>
+          <summary>Можно играть без роли?</summary>
+          <p>Да. Строй, исследуй биомы или выращивай урожай. За обычные занятия начисляются <a href="./progression.html">очки развития</a>. Рывок и Эхо руды доступны с первого входа.</p>
+        </details>
+        <details>
+          <summary>Где посмотреть свои навыки?</summary>
+          <p>Нажми <kbd>K</kbd>, чтобы открыть Атлас. В инвентаре кнопка «✦» показывает условия активации и оставшееся время восстановления.</p>
+        </details>
+      </div>
+    </section>
   </main>
   <footer class="site-footer">
     <div class="wrap">
-      <div class="footer-top">
-        <div>
-          <a class="brand" href="./" aria-label="Averis, главная"><img src="./favicon.svg" width="29" height="29" alt=""><span>AVERIS</span></a>
-          <p>Независимый Minecraft-проект.</p>
-        </div>
-        <nav aria-label="Дополнительная навигация">
-          <a href="./" aria-current="page">Главная</a>
-        <a href="./navigator.html">Навигатор</a>
-        <a href="./rules.html">Правила</a>
-        <a href="./launcher.html">Лаунчер</a>
+      <a class="brand" href="./" aria-label="Averis, главная"><img src="./assets/averis-winter-192.png" width="48" height="48" alt="">AVERIS</a>
+      <nav aria-label="Дополнительная навигация">
+        <a href="./navigator.html">Все разделы</a>
         <a href="./join.html">Как попасть</a>
-        </nav>
-        <a class="arrow-link" href="https://discord.gg/8wbv5TZtAA">Discord Averis <span aria-hidden="true">↗</span></a>
-      </div>
-      <div class="footer-bottom">
-        <span>© 2026 Averis. Проект не связан с Mojang или Microsoft.</span>
-        <button type="button" class="sound-toggle" aria-pressed="false" hidden>Звук интерфейса <span data-sound-state aria-hidden="true">выкл.</span></button>
-      </div>
+        <a href="https://discord.gg/8wbv5TZtAA">Discord ↗</a>
+      </nav>
+      <button type="button" class="sound-toggle" aria-pressed="false" hidden>Звук интерфейса <span data-sound-state aria-hidden="true">выкл.</span></button>
+      <small>© 2026 Averis. Проект не связан с Mojang или Microsoft.</small>
     </div>
   </footer>
 </body>

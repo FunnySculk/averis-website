@@ -85,3 +85,50 @@ if (Audio && soundButton) {
   });
   menu.addEventListener("click", () => { if (enabled) void playSound(); });
 }
+
+// Filter the original rule rows in place so links, numbering and text stay intact.
+if (toc) {
+  const box = toc.querySelector(".search");
+  const field = box.querySelector("#query");
+  const reset = box.querySelector("#reset");
+  const matches = box.querySelector("#matches");
+  const normalize = value => value.toLocaleLowerCase("ru").replaceAll("ё", "е").trim();
+  const sections = [...document.querySelectorAll(".rules-group")].map(group => ({
+    group,
+    link: toc.querySelector('a[href="#' + group.id + '"]').closest("li"),
+    rows: [...group.querySelectorAll(".rules-row")].map(row => ({
+      row, text: normalize(group.querySelector("h2").textContent + " " + [...row.querySelectorAll(".rule-id,h3,p")].map(node => node.textContent).join(" "))
+    }))
+  }));
+  function filterRules() {
+    const query = normalize(field.value);
+    const words = query.split(/\s+/);
+    let count = 0;
+    for (const { group, link, rows } of sections) {
+      let found = 0;
+      for (const { row, text } of rows) {
+        row.hidden = !words.every(word => text.includes(word));
+        if (!row.hidden) found++;
+      }
+      group.hidden = link.hidden = !found;
+      count += found;
+    }
+    reset.hidden = !query;
+    matches.textContent = !query ? "" : count ? "Найдено пунктов — " + count : "Совпадений нет. Попробуй другое слово.";
+  }
+  function showAll() {
+    field.value = "";
+    filterRules();
+  }
+  field.addEventListener("input", filterRules);
+  reset.addEventListener("click", () => { showAll(); field.focus(); });
+  addEventListener("hashchange", () => {
+    const selected = sections.find(s => "#" + s.group.id === location.hash);
+    if (selected?.group.hidden) {
+      showAll();
+      selected.group.scrollIntoView();
+    }
+  });
+  box.hidden = false;
+  filterRules();
+}

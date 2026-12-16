@@ -3,82 +3,96 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#0c2235">
-  <meta name="description" content="Официальный Averis Launcher для Windows и инструкция по установке.">
+  <meta name="theme-color" content="#08162b">
+  <meta name="description" content="Скачать Averis Launcher для Windows x64 и запустить Minecraft Java 26.2 с модами сервера.">
   <title>Лаунчер · Averis</title>
   <link rel="canonical" href="https://funnysculk.github.io/averis-website/launcher.html">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="ru_RU">
   <meta property="og:site_name" content="Averis">
   <meta property="og:title" content="Лаунчер · Averis">
-  <meta property="og:description" content="Официальный Averis Launcher для Windows и инструкция по установке.">
+  <meta property="og:description" content="Скачать Averis Launcher для Windows x64 и запустить Minecraft Java 26.2 с модами сервера.">
   <meta property="og:url" content="https://funnysculk.github.io/averis-website/launcher.html">
-  <meta property="og:image" content="https://funnysculk.github.io/averis-website/assets/averis-preview.jpg">
+  <meta property="og:image" content="https://funnysculk.github.io/averis-website/assets/aurora-preview.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="AVERIS. Серебристая бабочка над долиной">
+  <meta property="og:image:alt" content="AVERIS. Барашек и светящаяся бабочка под северным сиянием">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="icon" type="image/png" sizes="64x64" href="./assets/averis-winter-64.png">
+  <link rel="apple-touch-icon" href="./assets/averis-winter-192.png">
   <link rel="stylesheet" href="./app.css">
 
   <script src="./app.js" defer></script>
 </head>
-<body>
+<body class="launcher">
   <a class="skip" href="#content">К содержанию</a>
   <header class="site-header">
     <div class="wrap header-bar">
-      <a class="brand" href="./" aria-label="Averis, главная"><img src="./favicon.svg" width="29" height="29" alt=""><span>AVERIS</span></a>
-      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" hidden><span>Меню</span><span class="menu-symbol" aria-hidden="true"></span></button>
-      <nav id="site-nav" class="site-nav" aria-label="Основная навигация">
+      <a class="brand" href="./" aria-label="Averis, главная"><img src="./assets/averis-winter-192.png" width="48" height="48" alt="">AVERIS</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" hidden>Меню <span aria-hidden="true"></span></button>
+      <nav class="site-nav" id="site-nav" aria-label="Основная навигация">
         <a href="./about.html">О проекте</a>
         <a href="./characters.html">Персонажи</a>
         <a href="./progression.html">Развитие</a>
         <a href="./story.html">Сюжет</a>
         <a href="./rules.html">Правила</a>
         <a href="./launcher.html" aria-current="page">Лаунчер</a>
-        <a href="./join.html">Как попасть</a>
+        <a href="./join.html" class="nav-join">Как попасть</a>
       </nav>
-      <a class="header-discord" href="https://discord.gg/8wbv5TZtAA">Discord <span aria-hidden="true">↗</span></a>
+      <a class="header-discord" aria-label="Discord" href="https://discord.gg/8wbv5TZtAA"><svg aria-hidden="true" width="21" height="20" viewBox="0 0 24 22" fill="currentColor"><path fill-rule="evenodd" d="M5 4Q7 3 9 2l1 2h4l1-2q2 .5 4 2 3.8 5 4 12-2.4 2.4-6.2 3.5L15.5 17l2.2-1.3-.6-.4Q12 18 7 15.3l-.7.4L8.5 17l-1.3 2.5Q3.4 18.4 1 16 1.3 9 5 4ZM10 11.6a2 2.4 0 1 0-4 0 2 2.4 0 1 0 4 0Zm8 0a2 2.4 0 1 0-4 0 2 2.4 0 1 0 4 0Z"/></svg>Discord</a>
     </div>
   </header>
   <main id="content">
-<section class="page-head">
-  <div class="wrap">
-    <p class="kicker">Для Windows</p>
-    <h1>Лаунчер</h1>
-    <p class="lede">Averis Launcher автоматически устанавливает Minecraft, Fabric, Fabric API и все обязательные моды сервера, включая Astral Progression. Отдельно скачивать моды не нужно.</p>
-    <div class="actions"><a class="button" href="https://github.com/FunnySculk/AverisLauncher/releases/download/ServerAveris/Averis-2.2.6-setup.exe">Скачать установщик <span aria-hidden="true">↓</span></a><a class="arrow-link" href="https://github.com/FunnySculk/AverisLauncher/releases/tag/ServerAveris">Релиз на GitHub <span aria-hidden="true">↗</span></a></div>
-  </div>
-</section>
-<div class="wrap install-layout">
-  <section><h2>Установка</h2><ol class="steps">
-    <li><div><h3>Скачай установщик Windows</h3><p>Официальный файл называется <code>Averis-2.2.6-setup.exe</code>.</p></div></li>
-    <li><div><h3>Установи и открой лаунчер</h3><p>Запусти скачанный файл и пройди шаги установщика. Затем открой Averis Launcher из меню «Пуск».</p></div></li>
-    <li><div><h3>Запусти игру</h3><p>Войди через Ely.by и нажми «Играть». Лаунчер сам подготовит игру и обязательные моды. Для первого входа на сервер следуй инструкции команды, которую получишь после одобрения заявки.</p></div></li>
-  </ol></section>
-  <aside class="border-note"><h2>Версии</h2><dl class="specs"><div><dt>Averis Launcher</dt><dd>2.2.6</dd></div><div><dt>Minecraft Java</dt><dd>26.2</dd></div><div><dt>Astral Progression</dt><dd>Автоматически</dd></div></dl><p>Достаточно скачать и установить Averis Launcher. Все обязательные моды устанавливаются автоматически; ручная установка не требуется.</p><a class="arrow-link" href="./join.html">Как подать заявку <span aria-hidden="true">↗</span></a></aside>
-</div>
+    <section class="page-head">
+      <div class="wrap">
+        <p class="kicker"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 1v22M9 4l3 3 3-3M9 20l3-3 3 3M2 6l20 12M3 10l4-1-1-4m12 14-1-4 4-1M2 18 22 6M3 14l4 1-1 4M18 5l-1 4 4 1"/></svg> Windows x64 · 2.2.12</p>
+        <h1>Averis Launcher</h1>
+        <p class="lede">Зимняя сборка для Minecraft Java 26.2. Лаунчер сам загрузит игру, Fabric и обязательные моды.</p>
+        <div class="actions"><a class="button" href="https://github.com/FunnySculk/AverisLauncher/releases/download/ServerAveris/Averis-Winter-2.2.12.exe">Скачать для Windows<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg></a><a class="arrow-link" href="https://github.com/FunnySculk/AverisLauncher/releases/tag/ServerAveris">Релиз на GitHub<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 18 6M6 6h12v12"/></svg></a>
+        </div>
+      </div>
+    </section>
+    <section class="wrap steps">
+      <h2>Первый запуск</h2>
+      <ol>
+        <li>
+          <h3>Открой файл</h3>
+          <p>Сохрани <code>Averis-Winter-2.2.12.exe</code> в удобную папку и запусти его. Устанавливать лаунчер отдельно не нужно.</p>
+        </li>
+        <li>
+          <h3>Войди через Ely.by</h3>
+          <p>Используй аккаунт, с которым будешь играть на Averis. Затем нажми «Играть» и дождись загрузки сборки.</p>
+        </li>
+        <li>
+          <h3>Подключись к Averis</h3>
+          <p>Доступ на сервер откроет команда после <a href="./join.html">одобрения заявки</a>. В главном меню игры нажми «Играть».</p>
+        </li>
+      </ol>
+    </section>
+    <section class="wrap faq">
+      <h2>Помощь</h2>
+      <div>
+        <details>
+          <summary>Нужно ли ставить Astral Progression?</summary>
+          <p>Мод уже входит в сборку. Не добавляй вторую копию в папку mods. О навыках рассказываем в разделе <a href="./progression.html">«Развитие»</a>.</p>
+        </details>
+        <details>
+          <summary>Что делать, если игра не запускается?</summary>
+          <p>Проверь, что используешь Windows x64 и скачал файл из <a href="https://github.com/FunnySculk/AverisLauncher/releases/tag/ServerAveris">официального релиза</a>. Если ошибка осталась, пришли её текст и версию лаунчера в <a href="https://discord.gg/8wbv5TZtAA">Discord</a>. Не отправляй пароли и коды входа.</p>
+        </details>
+      </div>
+    </section>
   </main>
   <footer class="site-footer">
     <div class="wrap">
-      <div class="footer-top">
-        <div>
-          <a class="brand" href="./" aria-label="Averis, главная"><img src="./favicon.svg" width="29" height="29" alt=""><span>AVERIS</span></a>
-          <p>Независимый Minecraft-проект.</p>
-        </div>
-        <nav aria-label="Дополнительная навигация">
-          <a href="./">Главная</a>
-        <a href="./navigator.html">Навигатор</a>
-        <a href="./rules.html">Правила</a>
-        <a href="./launcher.html" aria-current="page">Лаунчер</a>
+      <a class="brand" href="./" aria-label="Averis, главная"><img src="./assets/averis-winter-192.png" width="48" height="48" alt="">AVERIS</a>
+      <nav aria-label="Дополнительная навигация">
+        <a href="./navigator.html">Все разделы</a>
         <a href="./join.html">Как попасть</a>
-        </nav>
-        <a class="arrow-link" href="https://discord.gg/8wbv5TZtAA">Discord Averis <span aria-hidden="true">↗</span></a>
-      </div>
-      <div class="footer-bottom">
-        <span>© 2026 Averis. Проект не связан с Mojang или Microsoft.</span>
-        <button type="button" class="sound-toggle" aria-pressed="false" hidden>Звук интерфейса <span data-sound-state aria-hidden="true">выкл.</span></button>
-      </div>
+        <a href="https://discord.gg/8wbv5TZtAA">Discord ↗</a>
+      </nav>
+      <button type="button" class="sound-toggle" aria-pressed="false" hidden>Звук интерфейса <span data-sound-state aria-hidden="true">выкл.</span></button>
+      <small>© 2026 Averis. Проект не связан с Mojang или Microsoft.</small>
     </div>
   </footer>
 </body>
